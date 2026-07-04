@@ -1,0 +1,8 @@
+2026-07-02 10:30:15 INFO User logged in
+2026-07-02 10:32:44 ERROR Database connection failed
+2026-07-02 10:33:18 WARNING Low disk space
+2026-07-02 10:35:50 ERROR Failed login for user admin
+2026-07-02 10:36:20 ERROR Failed login for user root
+2026-07-02 10:37:01 INFO Backup completed
+2026-07-02 10:40:15 WARNING Multiple failed login attempts
+2026-07-02 10:42:10 ERROR Unauthorized access detected
